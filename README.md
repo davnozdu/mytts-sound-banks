@@ -1,5 +1,7 @@
 # Звуковые базы MyTTS
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Аудио хранится в архивах GitHub Releases, а не в истории Git.
 
 - `open-sounds-events-v1`: 2850 записей событий: BigSoundBank, FSD50K и консервативно отобранные записи Freesound.
@@ -11,3 +13,13 @@
 Отбор основан на проверке метаданных предмета и действия и не гарантирует безошибочное распознавание аудио. Неоднозначные кандидаты исключены из расширения. Приложение пропускает неуверенное совпадение и использует генератор.
 
 События обрезаны до 8 секунд по активности и выровнены по громкости; фоны пережаты без обрезания длины. Манифесты содержат размеры и SHA-256 каждого файла и архива. База скачивается при включении в MyTTS.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
